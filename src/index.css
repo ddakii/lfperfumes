@@ -1,0 +1,57 @@
+:root {
+  /* White & purple palette */
+  --color-bg-dark: #ffffff;
+  --color-bg-mid: #f8f6fc;
+  --color-bg-card: #f3eff9;
+  --color-beige: #6b4e9e;
+  --color-beige-light: #8b7bb8;
+  --color-beige-muted: #7c6aa8;
+  --color-text: #1a1a2e;
+  --color-text-muted: #5c5c72;
+  --color-border: rgba(107, 78, 158, 0.2);
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Montserrat', system-ui, sans-serif;
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-bg-dark);
+  color: var(--color-text);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 400;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+button {
+  font-family: var(--font-body);
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
